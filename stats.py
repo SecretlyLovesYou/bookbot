@@ -11,4 +11,5 @@ def get_character_count(book_text):
     return character_count
 
 def sort_on(character_count):
-    return 
+    sorted_characters = []
+    
