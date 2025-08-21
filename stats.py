@@ -10,6 +10,12 @@ def get_character_count(book_text):
         character_count[char] += 1
     return character_count
 
-def sort_on(character_count):
-    sorted_characters = []
+def sort_on(item):
+    return item["num"]
     
+def sort_character_count(character_count):
+    char_dicts = []
+    for char, count in character_count.items():
+        char_dicts.append({"char": char, "num": count})
+    char_dicts.sort(reverse=True, key=sort_on)
+    return char_dicts
