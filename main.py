@@ -1,3 +1,11 @@
+import sys
+
+if len(sys.argv) != 2:
+    print("Usage: python main.py <path_to_book_text>")
+    sys.exit(1)
+
+filepath = sys.argv[1]
+
 from stats import get_num_words, get_character_count, sort_on, sort_character_count
 
 def get_book_text(filepath):
