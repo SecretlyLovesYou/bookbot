@@ -13,7 +13,7 @@ def get_book_text(filepath):
         return f.read()
 
 def main():
-    book_text = get_book_text("books/frankenstein.txt")
+    book_text = get_book_text(filepath)
     num_words = get_num_words(book_text)
     print(f"Found {num_words} total words")
     character_count = sort_character_count(get_character_count(book_text))
